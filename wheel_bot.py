@@ -10,7 +10,7 @@ from flask import Flask
 from threading import Thread
 
 # --- CONFIGURATION ---
-API_TOKEN = os.getenv("API_TOKEN")
+API_TOKEN = os.getenv("7224827222:AAGMylrgGYT6Vp7d6-384jQoWzua7LrnUQ4")
 ADMIN_ID = 702681 
 ADMIN_USERNAME = "@wheelbetrupe"
 CHANNEL_LINK = "https://t.me/Wheelbetpredictor12"
